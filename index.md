@@ -59,12 +59,12 @@ __Undergraduate Research Assistant__
 - Analyzed Lignin gene expression of transcriptional reporter lines of in the roots of cellulose deficient Arabidopsis plants. Discovered that roots grown in light had increased transcripts of monolignol synthesis genes and hypothesized to be a defense mechanism for _A. thaliana_.
 
 ## Publications *(2 under review)*  
-`Expected 2026 `
+`Expected 2027 `
 __[Webvision](https://www.webvision.pitt.edu/) Chapter: Transcription factors in photoreceptor development__
 - Authors: **Carinna Householder**, Juan Angueyra
 - Manuscript in progress for a co-authored chapter reviewing how Transcription Factors are utilized in photoreceptor development across species and through evolution. 
 
-`Expected 2026`
+`Expected 2027`
 __Transcriptional regulation by TBX2 paralogs creates diversity within photoreceptor subtypes__
 - Authors: **Carinna Householder**, Autumn Lee, Sofia Apgar, Annabella Rinaldi, Juan Angueyra
 - First-author manuscript in progress that characterizes the role for *tbx2* genes in photorecepter generation and behavioral consequences when photoreceptors imporperly form in development. 
